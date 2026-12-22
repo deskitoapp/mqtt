@@ -33,7 +33,7 @@ Updating on Windows: download the new ZIP and replace the folder. Your data live
 
 ## What it does
 
-Deskito MQTT turns your Android phone or tablet (and Windows PC) into a complete local MQTT Broker, Multi-Connection Client, Visual Dashboard Studio, and Pro Protocol Inspector for IoT, smart home, ESP32, Arduino, and edge development. 100% local, zero cloud lock-in, zero accounts, zero ads.
+Deskito MQTT (https://deskito.app) turns your Android phone or tablet (and Windows PC) into a complete local MQTT Broker, Multi-Connection Client, Visual Dashboard Studio, and Pro Protocol Inspector for IoT, smart home, ESP32, Arduino, and edge development. 100% local, zero cloud lock-in, zero accounts, zero ads.
 
 ### 1-tap live demo — connect hardware in 10 seconds
 
@@ -65,6 +65,8 @@ Deskito MQTT turns your Android phone or tablet (and Windows PC) into a complete
 
 - Instant in-app switcher + "Understand MQTT in 2 Minutes" guide in English, Italiano, Español, Français, Deutsch, Português.
 - Free for personal and educational use. Zero ads, zero tracking.
+
+**Other languages:** [de-DE](docs/i18n/README.de-DE.md) · [es-ES](docs/i18n/README.es-ES.md) · [fr-FR](docs/i18n/README.fr-FR.md) · [id](docs/i18n/README.id.md) · [it-IT](docs/i18n/README.it-IT.md) · [nl-NL](docs/i18n/README.nl-NL.md) · [pl-PL](docs/i18n/README.pl-PL.md) · [pt-BR](docs/i18n/README.pt-BR.md) · [tr-TR](docs/i18n/README.tr-TR.md)
 
 ## Privacy
 
