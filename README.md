@@ -27,7 +27,7 @@ Deskito MQTT puts a full MQTT 3.1.1 / 5.0 broker, a multi-connection client, a p
 
 ## At a glance
 
-|  |  |
+| Topic | Details |
 | :--- | :--- |
 | **Platforms** | Android (Google Play) · Windows 10/11 x64 (installer or portable ZIP) |
 | **Account** | Not needed. No sign-up, no ads, no tracking, no analytics. |
@@ -105,7 +105,7 @@ The app opens network connections only to devices on your local network, and to 
 
 ## Technical details
 
-|  |  |
+| Item | Specification |
 | :--- | :--- |
 | **Protocols** | MQTT 3.1.1 and 5.0 over TCP, WebSocket and TLS |
 | **Default ports** | 1883 (TCP), 8083 (WebSocket), 8883 (TLS) |
