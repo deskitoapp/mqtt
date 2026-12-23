@@ -21,7 +21,7 @@
 <a href="https://www.deskito.app/en/mqtt">Website</a>
 </p>
 
-<p align="center"><img src="assets/windows.png" width="860" alt="Deskito MQTT running on Windows 11"></p>
+<p align="center"><img src="assets/windows.png" width="860" alt="Deskito MQTT running on Windows"></p>
 
 Deskito MQTT puts a full MQTT 3.1.1 / 5.0 broker, a multi-connection client, a protocol inspector and a dashboard builder in one app for Android and Windows. Start a broker on your laptop or phone, point your ESP32, Arduino or Home Assistant at it, and watch every topic and packet live, without installing a server or creating an account.
 
